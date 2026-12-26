@@ -1,11 +1,6 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import "./globals.css";
-
-export const metadata: Metadata = {
-  title: "عبد النور بلحسين | المنصة الرسمية",
-  description: "منصة التعريف بالمسار والرؤية والمشروع والتصورات المستقبلية.",
-};
-
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="ar" dir="rtl"><body>{children}</body></html>;
-}
+import { SiteShell } from "./components";
+export const metadata: Metadata = { title: "عبد النور بلحسين | المنصة التعريفية", description: "منصة تعريفية بالمسار الأكاديمي والمهني والرؤية والمبادرات." };
+export default function RootLayout({children}:{children:ReactNode}) { return <html lang="ar" dir="rtl"><body><SiteShell>{children}</SiteShell></body></html>; }

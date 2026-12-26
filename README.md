@@ -1,43 +1,28 @@
-# منصة عبد النور بلحسين
+# Abdennour Belhocine – Multi-page Portal
 
-بوابة عربية تعريفية وتفاعلية مبنية باستخدام Next.js 14.
+## Pages
+- `/` Home
+- `/about` Introduction
+- `/experience` Academic and professional path
+- `/vision` Vision
+- `/program` Program and proposals
+- `/initiatives` Projects and initiatives
+- `/institutions` Institutional links
+- `/contact` Contact and participation
 
-## المتطلبات
-- Node.js 18.17 أو أحدث
-- npm
-
-## التشغيل محلياً
+## Run locally
 ```bash
 npm install
 npm run dev
 ```
-ثم افتح: http://localhost:3000
 
-## البناء والتحقق
-```bash
-npm run build
-```
+## Deploy
+Push the project files to the connected GitHub repository. Vercel will redeploy automatically.
 
-## النشر على Vercel
-1. أنشئ مستودعاً جديداً على GitHub وارفع محتويات هذا المجلد.
-2. افتح https://vercel.com/new واربط المستودع.
-3. اترك إعدادات Next.js الافتراضية ثم اختر Deploy.
-4. سيُنشأ نطاق تجريبي مجاني على vercel.app.
+## Identity assets
+- The Algerian flag is referenced from the Wikimedia Commons SVG file documented as an SVG implementation of Algerian law 63-145. It is not redrawn or stylized in this project.
+- Institutional logos are intentionally not fabricated. The institutional page currently displays names and links to official websites only. Add official logo files only after verifying them against the institutions' own current websites.
+- The original portrait asset is retained at `public/images/abdennour-belhocine.webp`.
 
-## ملاحظات قبل النشر العام
-- نموذج التواصل في النسخة الحالية واجهة أولية تستخدم mailto مع عنوان تجريبي `contact@example.com`. يجب استبداله ببريدك أو ربطه بخدمة استقبال رسائل/قاعدة بيانات قبل إطلاقه.
-- أضف صورتك الرسمية والوثائق التي تسمح بنشرها.
-- راجع كل المعلومات والسيرة والتواريخ والألقاب قبل الإطلاق، وأضف تفاصيل البرنامج والمقترحات بعد اعتمادها.
-- المنصة لا تدّعي وجود اعتماد أو صفة رسمية للجهة المستضيفة؛ عدّل وصف الترشح وفق الصيغة القانونية الدقيقة.
-
-
-## محتوى السيرة المنشور
-تتضمن النسخة الحالية معلومات عامة شاركها صاحب المنصة عن:
-- التكوين في الاقتصاد الكمي والاقتصاد الرقمي بجامعة الجزائر 3.
-- التمثيل الجامعي وطلبة الاقتصاد الرقمي.
-- تجارب مهنية في شركات تجارية وإنتاجية.
-- التنشيط والتقديم والتعليق الصوتي والمشاركة في تنظيم مسابقة الموجو لصحافة الموبايل.
-- تأسيس Digital Minds Hub والتجارب الرقمية والابتكارية.
-- الاهتمام بتحليل الأسواق المالية والبرمجة والتصميم وتطوير التطبيقات.
-
-يجب تدقيق أسماء الجهات والتواريخ والصفات وإرفاق الشهادات قبل النشر العام. لم تُدرج معلومات صحية أو خاصة أو بيانات اتصال شخصية.
+## Important
+The contact page is informational only; it does not claim to send messages because no email service or database has been configured.

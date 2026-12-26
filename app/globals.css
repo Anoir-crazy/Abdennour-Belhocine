@@ -30,3 +30,81 @@
 .hero-portrait .card-bottom{bottom:55px;left:-10px}
 @media(max-width:900px){.hero-portrait{transform:scale(.9)}}
 @media(max-width:650px){.hero-portrait{height:390px;transform:scale(.82);transform-origin:top center;margin:0 0 -55px}.portrait-frame,.portrait-accent{height:370px;width:300px}.hero-portrait .card-top{right:-22px;top:50px}.hero-portrait .card-bottom{left:-22px;bottom:40px}}
+
+.institutions-section{background:#fff}
+.institutions-head{margin-top:15px}
+.institutions-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:38px}
+.institution-card{display:flex;align-items:center;gap:24px;border:1px solid var(--line);padding:24px;background:#fff;min-height:150px;transition:.2s}
+.institution-card:hover{border-color:#c7b38d;transform:translateY(-3px);box-shadow:0 14px 35px #15243a0b}
+.institution-logo{width:112px;height:112px;flex:0 0 112px;display:grid;place-items:center;border-radius:12px;background:#f7f8fa;padding:9px}
+.institution-logo img{width:100%;height:100%;object-fit:contain}
+.institution-copy{display:flex;flex-direction:column;gap:7px}
+.institution-copy b{font-size:16px;color:var(--navy)}
+.institution-copy span{font:11px Manrope;color:#8994a3}
+.institution-copy small{display:flex;align-items:center;gap:5px;color:#a48753;font-size:11px;margin-top:7px}
+.institution-note{font-size:11px;color:#8994a3;line-height:1.8;margin-top:18px}
+@media(max-width:650px){.institutions-grid{grid-template-columns:1fr}.institution-card{gap:17px;padding:17px}.institution-logo{width:88px;height:88px;flex-basis:88px}}
+
+/* Multi-page navigation and national identity */
+.desktop-nav{gap:clamp(10px,1.35vw,22px);font-size:12px;align-items:center}
+.desktop-nav a{position:relative;padding:9px 0;transition:color .22s ease}
+.desktop-nav a:after{content:"";position:absolute;right:0;bottom:1px;width:0;height:2px;background:#b99a60;transition:width .25s ease}
+.desktop-nav a:hover:after{width:100%}
+.mobile-nav{display:none}
+.modern-btn,.nav-cta,.btn-ghost,.institution-card,.section-card,.topic-card{transition:transform .22s ease,box-shadow .22s ease,background .22s ease,border-color .22s ease}
+.modern-btn{box-shadow:0 8px 22px rgba(185,154,96,.18)}
+.modern-btn:hover{transform:translateY(-3px);box-shadow:0 13px 28px rgba(185,154,96,.28)}
+.btn-ghost:hover{transform:translateY(-2px);background:rgba(255,255,255,.08)}
+.page-hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#101d32,#1a304c);color:#fff;padding:82px 0 88px}
+.page-hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(255,255,255,.08);border-radius:50%;left:-90px;top:-175px;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 90px rgba(255,255,255,.02)}
+.page-hero .container{position:relative;z-index:1}
+.page-kicker{display:flex;align-items:center;gap:12px;color:#c9ad7a;font-size:12px}
+.page-hero h1{font-size:clamp(36px,5vw,58px);margin:24px 0 12px;line-height:1.4}
+.page-hero p{max-width:720px;color:#bdc8d6;font-size:15px;line-height:2.1;margin:0}
+.flag-mark{width:90px;height:60px;display:block;border-radius:3px;box-shadow:0 6px 18px #07132324;overflow:hidden}
+.flag-small{width:31px;height:21px;border-radius:2px;box-shadow:none;flex:0 0 auto}
+.flag-label{display:flex;align-items:center;gap:9px}
+.home-overview{background:#fff}
+.home-band{background:#f1f4f7;padding:68px 0;overflow:hidden}
+.home-band-inner{display:flex;align-items:center;justify-content:space-between;gap:35px}
+.home-band h2{font-size:clamp(30px,4vw,44px);line-height:1.55;margin:15px 0;color:var(--navy)}
+.home-band h2 em{color:#a48753;font-style:normal}
+.home-band p{color:#6f7c8e;line-height:2;font-size:13px;max-width:580px}
+.multi-page-cards{grid-template-columns:repeat(3,1fr)}
+.split-content{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.split-content h2,.prose h2,.contact-info-card h2{font-size:clamp(30px,4vw,43px);line-height:1.6;color:var(--navy);margin:18px 0}
+.split-content h2 em,.prose h2 em,.contact-info-card h2 em{font-style:normal;color:#a48753}
+.prose{max-width:760px;color:#6e7c8f;font-size:14px;line-height:2.2}
+.prose h2{font-size:25px}
+.prose p{margin:0 0 20px}
+.page-next{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:38px;padding-top:25px;border-top:1px solid var(--line)}
+.page-next p{color:#718096;font-size:13px}
+.program-topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.topic-card{border:1px solid var(--line);padding:28px 24px;min-height:205px;background:#fff}
+.topic-card:hover{transform:translateY(-4px);border-color:#c9b48e;box-shadow:0 14px 32px #15243a0d}
+.topic-card>span{color:#b99a60;font:12px Manrope}
+.topic-card h3{font-size:17px;margin:22px 0 10px;color:var(--navy)}
+.topic-card p{font-size:12px;line-height:2;color:#758296;margin:0}
+.institution-wordmark{width:112px;height:112px;flex:0 0 112px;border-radius:12px;display:grid;place-content:center;text-align:center;font-weight:700;font-size:17px;line-height:1.5;background:#f5f7f9;color:var(--navy);border:1px solid #e5eaf0}
+.council-wordmark{border-bottom:4px solid #167c57}
+.ministry-wordmark{border-bottom:4px solid #c52b43}
+.institution-copy .light-action{align-self:flex-start;margin-top:5px;padding:10px 12px;border-color:#e0e5ec;color:var(--navy);font-size:11px;border-radius:5px}
+.official-note{margin-top:26px;padding:20px 23px;background:#f7f8fa;border-right:3px solid #b99a60;color:#6f7c8e;font-size:12px;line-height:2}
+.official-note b{color:var(--navy);font-size:13px}
+.official-note p{margin:5px 0 0}
+.contact-info-card{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center;background:#f7f8fa;padding:48px;border-radius:12px}
+.contact-info-card p{color:#728095;font-size:13px;line-height:2.1}
+.contact-placeholder{background:#fff;border:1px solid var(--line);padding:35px;text-align:center;border-radius:10px;display:flex;align-items:center;flex-direction:column;gap:10px}
+.contact-placeholder b{color:var(--navy)}
+.contact-placeholder p{margin:0;font-size:12px}
+.contact-icon{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#f4efe5;color:#a48753;font-size:25px}
+.footer-country{display:flex;align-items:center;gap:9px;color:#aab5c3;font-size:10px}
+@media(max-width:1100px){.desktop-nav{gap:10px;font-size:11px}.nav-cta{padding:10px 11px;font-size:11px}}
+@media(max-width:900px){.desktop-nav{display:none}.nav-cta{display:none}.mobile-menu{display:block;border:1px solid #e6eaf0;border-radius:8px;padding:9px;cursor:pointer}.mobile-nav{display:grid;position:absolute;top:70px;right:0;left:0;background:#fff;padding:10px 24px 18px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px #15243a12;z-index:30}.mobile-nav a{display:flex;justify-content:space-between;align-items:center;padding:14px 5px;border-bottom:1px solid #eef1f4;font-size:13px;color:var(--navy)}.multi-page-cards{grid-template-columns:repeat(2,1fr)}.program-topic-grid{grid-template-columns:repeat(2,1fr)}.split-content{gap:35px}.contact-info-card{gap:30px;padding:32px}}
+@media(max-width:650px){.page-hero{padding:60px 0 65px}.page-hero h1{font-size:36px}.page-hero p{font-size:13px}.multi-page-cards,.program-topic-grid{grid-template-columns:1fr}.home-band-inner{align-items:flex-start;flex-direction:column}.home-band .flag-mark{width:78px;height:52px}.split-content,.contact-info-card{grid-template-columns:1fr;gap:20px}.page-next{align-items:flex-start;flex-direction:column}.institution-wordmark{width:82px;height:82px;flex-basis:82px;font-size:14px}.footer-country{width:100%;order:4}.footer-inner{gap:13px}}
+
+:root{--algeria-green:#006633;--algeria-red:#d21034}
+.site-header{border-top:3px solid transparent;border-image:linear-gradient(90deg,var(--algeria-green) 0 50%,#fff 50% 75%,var(--algeria-red) 75% 100%) 1}
+.page-kicker .flag-small{outline:1px solid #ffffff30}
+.hero-note .note-line{background:var(--algeria-green);box-shadow:12px 0 0 var(--algeria-red)}
+.nav-cta:hover{background:#eef4f0;color:var(--algeria-green);transform:translateY(-2px)}
